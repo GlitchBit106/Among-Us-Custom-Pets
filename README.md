@@ -12,7 +12,7 @@ A lightweight, **100% client-side** BepInEx 6 (IL2CPP) plugin for *Among Us* tha
 
 ### 📦 Quick Install
 1. Install **BepInEx 6 (IL2CPP)** for *Among Us*.
-2. Download `PetLoader.dll` below and drop it into `Among Us/BepInEx/plugins/`.
+2. Download `PetLoader.dll` From The Release and drop it into `Among Us/BepInEx/plugins/`.
 3. Launch the game once to generate the `Pets` folders.
 4. Add your `.png` files into `Pets/Static/` (or numbered frames inside `Pets/Animated/<PetName>/`).
 5. Launch *Among Us* and enjoy!
